@@ -36,9 +36,6 @@ Terminology drift is the silent killer of documentation quality. When the same f
 │   ├── term-submission-form.md   # Template for requesting new terms
 │   ├── approval-process.md       # How new terms get vetted
 │   └── localization-handoff.md   # Glossary export for translators
-├── tooling/
-│   ├── term_validator.py        
-│   └── rules.json
 ├── product-specific/
 │   ├── monitor-terminology.md    # Monitor product glossary
 │   ├── projector-terminology.md  # Projector product glossary
