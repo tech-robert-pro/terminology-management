@@ -1,4 +1,4 @@
-# Localization Cost Analysis — Mechanism and Measurement
+# Localization Cost Mechanisms and Measurement
 
 **Honesty note:** This document explains *why* controlled vocabulary reduces
 translation cost and *how to measure* that reduction. It does not publish
